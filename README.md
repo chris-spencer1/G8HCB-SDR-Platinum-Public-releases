@@ -6,7 +6,7 @@ Official Windows x64 downloads for G8HCB SDR Platinum, a software-defined radio 
 
 **[Download the Windows x64 installer](https://github.com/chris-spencer1/G8HCB-SDR-Platinum-Public-releases/releases/download/v2026.12.13.1/G8HCB-SDR-Platinum-Setup-2026.12.13.1.exe)**
 
-Run the setup EXE to install for your Windows user account. Receiver drivers are installed separately. [Release notes](https://github.com/chris-spencer1/G8HCB-SDR-Platinum-Public-releases/releases/tag/v2026.12.13.1) · [Matching source ZIP](https://github.com/chris-spencer1/G8HCB-SDR-Platinum-Public-releases/releases/download/v2026.12.13.1/G8HCB-SDR-Platinum-Source-2026.12.13.1.zip) · [SHA-256 checksums](https://github.com/chris-spencer1/G8HCB-SDR-Platinum-Public-releases/releases/download/v2026.12.13.1/SHA256SUMS-2026.12.13.1.txt)
+Run the setup EXE to install for your Windows user account. Receiver drivers are installed separately. [Release notes](https://github.com/chris-spencer1/G8HCB-SDR-Platinum-Public-releases/releases/tag/v2026.12.13.1) · [SHA-256 checksums](https://github.com/chris-spencer1/G8HCB-SDR-Platinum-Public-releases/releases/download/v2026.12.13.1/SHA256SUMS-2026.12.13.1.txt)
 
 ## Signal Sniper
 
