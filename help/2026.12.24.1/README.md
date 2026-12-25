@@ -25,7 +25,8 @@ This guide covers the refreshed **2026.12.24.1** installer, including the ten-mi
 15. [DAB and television](#dab-and-television) — Scan multiplexes and record TV transport streams
 16. [Display and shortcuts](#display-and-shortcuts) — Customise the interface and learn keyboard controls
 17. [Files and privacy](#files-and-privacy) — Manage local data and online services
-18. [Troubleshooting](#troubleshooting) — Diagnose missed calls, audio issues and missing positions
+18. [Sharing code and builds](#sharing-code-and-builds) — Check what to provide when redistributing software
+19. [Troubleshooting](#troubleshooting) — Diagnose missed calls, audio issues and missing positions
 
 ## Getting started
 
@@ -383,6 +384,28 @@ In **File → UI Settings**, preview **Colours**, **Display**, **Interface** and
 - Offline coastlines use bundled geography. OpenStreetMap street tiles require a connection for uncached areas. HexDB identity lookups use the aircraft identifier and successful results can be cached for seven days. Opening ADS-B Exchange, Google Maps or Buy Me a Coffee visits an external site. Local receiver operation can continue without these sites.
 - Receiver drivers are installed separately. Uninstall keeps user data by default. Read the data-removal choice carefully and back up material you want to retain.
 - **Help → Feature guides** opens the built-in reference. **About → Licences** contains notices and credits. The matching source ZIP includes build instructions, dependency records and licence information.
+
+## Sharing code and builds
+
+**If you redistribute a GPL-covered build, you must also make its complete Corresponding Source available to recipients under the GPL.** This applies to original and modified builds. You can use the app and make private changes without publishing your work.
+
+### What to include when you share
+
+| What you share | What to do |
+| --- | --- |
+| Copies of GPL-covered source code | Include the GPL text and keep the copyright, licence, attribution and warranty notices that apply to the files. |
+| A modified version of the GPL-covered program | Clearly identify your changes and their dates. License the covered work as a whole under the applicable GPL terms. Recipients must remain free to use, study, modify and redistribute it. |
+| An EXE, installer or other binary containing GPL-covered code | Follow a distribution method in section 6 of the GPL. For downloads, give recipients equivalent access to the complete source for that exact build at no extra charge. A direct link beside the binary is the simplest way. |
+
+### What counts as Corresponding Source
+
+Supply the form developers would edit, including your modifications, the required library sources, interface files and scripts needed to build, install, run and modify the program. The GPL defines exceptions for system libraries and some generally available tools. Include build instructions so recipients can use the files.
+
+For example, if you change the Sniper recording filters and share a new installer, put the source for **your changed build** alongside it. A link to the original release alone leaves out your changes. Keep the version and file hashes together so users can identify the correct pair.
+
+If you reuse GPL-covered code in another program, the GPL applies to the whole distributed work when it forms a derivative work. Independent programs distributed alongside it retain their own licences. Each third-party component keeps its applicable terms. Check the notices for the files you use.
+
+Read the [GNU General Public License version 3](https://opensource.org/license/gpl-3.0), especially sections 1, 2, 4, 5, 6 and 10. The source package includes `COPYING` and `release/THIRD-PARTY-NOTICES.md`. This guide summarises the terms and adds no new conditions.
 
 ## Troubleshooting
 

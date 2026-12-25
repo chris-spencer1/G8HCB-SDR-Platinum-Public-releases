@@ -8,6 +8,8 @@ Windows x64 software-defined radio for live listening, wideband scanning, multic
 
 The installer was refreshed under the same version number. If you downloaded it earlier, use the link above to get the update. For the application source and build instructions, download `G8HCB-SDR-Platinum-Source-2026.12.24.1.zip`. GitHub’s automatic archives contain only this downloads repository.
 
+> **Reusing code?** The [GNU GPL v3](https://opensource.org/license/gpl-3.0) requires you to provide access to the matching source when you redistribute a covered binary. [See what to share](help/2026.12.24.1/README.md#sharing-code-and-builds).
+
 **[Read the full online user guide · 2026.12.24.1](help/2026.12.24.1/README.md)**
 
 [First setup](help/2026.12.24.1/README.md#getting-started) · [Receiver settings](help/2026.12.24.1/README.md#receiver-setup) · [Sniper recording](help/2026.12.24.1/README.md#multichannel-recording) · [Playback filters](help/2026.12.24.1/README.md#search-and-playback) · [Keyboard shortcuts](help/2026.12.24.1/README.md#display-and-shortcuts) · [Troubleshooting](help/2026.12.24.1/README.md#troubleshooting)
@@ -110,6 +112,14 @@ Zoom the linked spectrum and waterfall from 1× to 16×, pan through the capture
 - **Nooelec NESDR SMArt v5** uses WinUSB. TV is currently unsupported.
 - **RX-888 and RX-888 MkII** require the Cypress FX3 driver and a USB 3 connection. Use the appropriate HF or VHF/UHF input. Separate broadcast gain and TV clock settings are available.
 - **RTL-SDR Blog V3, V4 and V4L (Lite)** support is experimental. Feedback on these receivers is especially welcome.
+
+## Sharing code and builds
+
+**If you redistribute a GPL-covered build, you must also make its complete Corresponding Source available to recipients under the GPL.** This applies to original and modified builds. You can use the app and make private changes without publishing your work.
+
+Keep the applicable copyright, licence and warranty notices. Include the GPL, mark and date changes, and preserve recipients’ rights under it. If you distribute a derivative of the GPL-covered program, the covered work as a whole must follow the GPL. Choosing a different open-source licence alone does not meet that requirement. Other components retain their own licence terms.
+
+[Source-sharing checklist and example](help/2026.12.24.1/README.md#sharing-code-and-builds) · [GNU GPL version 3](https://opensource.org/license/gpl-3.0)
 
 ## Help, privacy and feedback
 
